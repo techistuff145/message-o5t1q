@@ -1,0 +1,3 @@
+# MULTIPLIED LINKS (2 total across 1 sites via standard):
+https://cdn.jsdelivr.net/gh/techistuff145/message-o5t1q@main/v0001/message.txt
+https://raw.githubusercontent.com/techistuff145/message-o5t1q/main/v0002/message.txt
